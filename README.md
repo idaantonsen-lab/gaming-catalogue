@@ -7,7 +7,7 @@ Gjord av Ida Antonsen, KYH-FE25, för examination B i JavaScript 2. 2026-02-06
 
 ## Hur du öppnar projektet;
 
-- Clona repot, eller ladda ner zip, från; https://github.com/idaantonsen-lab/automatic-chainsaw.git
+- Clona repot, eller ladda ner zip, från; https://github.com/idaantonsen-lab/gaming-catalogue.git
 
 - Öppna i VScode
 
@@ -25,22 +25,22 @@ Klart!
 ## Krav som uppfylls:
 
 - [x] En React Single Page Application (SPA) byggd med Vite
-
+      
 - [x] Client-side routing med React Router
-
+      
 - [x] 3 routes/views (Home, Favorites, About)
-
-- [x] Navigation med hjälp av NavLink 
-
+      
+- [x] Navigation med hjälp av NavLink
+      
 - [x] Användning av komponenter (GameCard och Navbar)
-
+      
 - [x] Data skickas mellan komponenter (via props)
-
+      
 - [x] Interaktivitet med useState (sökfält och lägg till/ta bort favorit)
-
+      
 - [x] Datahämtning från externt API (RAWG) med fetch i useEffect
-
-- [x] Loading state visas medans data hämtas och felhantering vid misslyckad datahämtning
+      
+- [x] Loading state visas medan data hämtas och felhantering vid misslyckad datahämtning
 
 
 
