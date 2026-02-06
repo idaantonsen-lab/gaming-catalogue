@@ -1,7 +1,9 @@
 # Gaming-katalog
 
 Detta är en gaming-katalog där du kan söka efter tv- och dataspel och lägga till dem i favoriter.
-En React Single Page Application (SPA) byggd med vite. Sökfunktionen hämtar data från ett externt API (RAWG)
+
+En React Single Page Application (SPA) byggd med vite. Sökfunktionen hämtar data från ett externt API (RAWG).
+
 Gjord av Ida Antonsen, KYH-FE25, för examination B i JavaScript 2. 2026-02-06
 
 
